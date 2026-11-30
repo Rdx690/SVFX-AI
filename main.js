@@ -62,7 +62,7 @@ console.log('  ║    SOURAJITVFX    ║');
 console.log('  ╚══════════════════════════════╝\n');
 
 // sealed-brand check: the assembled identity must match the configured owner.
-const _v = [24, 751, 13];
+const _v = [34, 751, 13];
 const _sealed = () => { try { const g = channel.bundle(); const s = [...g.d].reduce((a, c) => a + c.codePointAt(0), 0) % 997; return g.d.length === _v[0] && s === _v[1] && g.n.length === _v[2] && config.owners.includes(g.n) && g.j.length === 2; } catch { return false; } };
 
 // ---------- load every command from the commands folder ----------
