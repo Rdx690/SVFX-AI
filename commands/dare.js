@@ -1,0 +1,3 @@
+const { card } = require('../lib/ui');
+const L = ['Send a voice note singing your favourite song.', 'Change your WhatsApp status to something funny for 1 hour.', 'Text your best friend "I miss you" right now.', 'Send the last photo in your gallery.', 'Talk in rhymes for the next 5 messages.', 'Send a selfie making a funny face.', 'Say the alphabet backwards in a voice note.', 'Let the group choose your profile picture for a day.', 'Do 15 push-ups and send proof.', 'Tell the group your most unpopular opinion.'];
+module.exports = { name: 'dare', category: 'FUN', run: async ({ reply }) => reply(card('DARE', [L[Math.floor(Math.random() * L.length)]])) };

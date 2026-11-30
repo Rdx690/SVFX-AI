@@ -1,0 +1,1 @@
+module.exports = require('../lib/dlcmd')({ name: 'fb', alias: ['facebook', 'fbdl'], title: 'FACEBOOK', hosts: /(facebook\.com|fb\.watch|fb\.com)/i, example: 'https://www.facebook.com/watch?v=XXXXXXXX' });

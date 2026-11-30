@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: sourajitvfx
+    runtime: docker
+    healthCheckPath: /healthz
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: PAIRING_API_KEY
+        sync: false
+      - key: API_CORS_ORIGIN
+        value: '*'
+      - key: API_RATE_LIMIT
+        value: '10'
+      - key: PORT
+        value: 8080

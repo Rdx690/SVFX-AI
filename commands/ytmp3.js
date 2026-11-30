@@ -1,0 +1,1 @@
+module.exports = require('../lib/dlcmd')({ name: 'ytmp3', alias: ['yta', 'song', 'ytaudio'], title: 'YOUTUBE AUDIO', want: 'audio', hosts: /(youtube\.com|youtu\.be)/i, example: 'https://youtu.be/XXXXXXXXXXX' });

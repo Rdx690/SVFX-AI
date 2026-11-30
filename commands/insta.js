@@ -1,0 +1,1 @@
+module.exports = require('../lib/dlcmd')({ name: 'insta', alias: ['ig', 'instagram', 'reel'], title: 'INSTAGRAM', hosts: /(instagram\.com|instagr\.am)/i, example: 'https://www.instagram.com/reel/XXXXXXXX' });

@@ -1,0 +1,3 @@
+const { card } = require('../lib/ui');
+const L = ["What's the most embarrassing thing you've ever done?", "What's a secret you've never told anyone?", 'Who was your first crush?', "What's the biggest lie you've told?", "What's your biggest fear?", 'Have you ever cheated on a test?', "What's the last thing you searched on your phone?", 'Which app do you waste the most time on?', "What's one habit you want to quit?", 'Who in this chat do you trust the most?'];
+module.exports = { name: 'truth', category: 'FUN', run: async ({ reply }) => reply(card('TRUTH', [L[Math.floor(Math.random() * L.length)]])) };
